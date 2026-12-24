@@ -1,4 +1,5 @@
 def total(items):
+    """Sum of the items, 0 for an empty list."""
     return sum(items)
 
 
